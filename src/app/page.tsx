@@ -1,39 +1,20 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f5f5;
-  color: #222;
-}
 
-nav {
-  background: #004080;
-  padding: 15px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-right: 20px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  text-decoration: underline;
-}
-
-main {
-  padding: 20px;
-}
-
-.container {
-  max-width: 800px;
-  margin: auto;
-  background: white;
-  padding: 20px;
-  border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-
-h1 {
-  color: #004080;
+export default function HomePage() {
+  return (
+    <div className="container">
+      <h1>Welcome to Our Simple Site</h1>
+      <p>
+        This is a demo website built with Next.js. Navigate through the menu to
+        explore more pages.
+      </p>
+      <div style={{ marginTop: "20px" }}>
+        <img src="/pic.jpg" alt="Home Image" width="600" height="400" />
+        <img
+          src="/your-image.jpg"
+          alt="Demo"
+          style={{ maxWidth: "100%", borderRadius: "6px" }}
+        />
+      </div>
+    </div>
+  );
 }
